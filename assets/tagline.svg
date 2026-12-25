@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="title desc">
+<title id="title">Build reliable systems. Automate infrastructure. Engineer solutions.</title><desc id="desc">Animated engineering specialties: systems and DevOps, infrastructure automation, software engineering, cloud native and IoT.</desc>
+<style>
+.phrase{animation:cycle 16s infinite;opacity:0}.first{opacity:1}.second{animation-delay:-12s}.third{animation-delay:-8s}.fourth{animation-delay:-4s}
+@keyframes cycle{0%,20%{opacity:1}23%,98%{opacity:0}100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.phrase{animation:none;opacity:0}.first{opacity:1}}
+</style>
+<rect x="1" y="1" width="1198" height="90" rx="14" fill="#0B1120" stroke="#34527A" stroke-width="2"/>
+<g text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="600" fill="#67E8F9">
+<text class="phrase first" x="600" y="56">Build reliable systems. Automate infrastructure. Engineer solutions.</text>
+<text class="phrase second" x="600" y="56">System &amp; DevOps Engineering</text>
+<text class="phrase third" x="600" y="56">Infrastructure Automation &amp; Software Engineering</text>
+<text class="phrase fourth" x="600" y="56">Cloud Native Systems &amp; IoT</text>
+</g>
+</svg>
